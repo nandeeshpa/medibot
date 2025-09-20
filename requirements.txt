@@ -1,0 +1,13 @@
+sentence-transformers>=2.3.0
+langchain
+flask
+pypdf
+python-dotenv
+pinecone[grpc]
+langchain-pinecone
+langchain_community
+langchain_openai
+langchain_experimental
+langchain_huggingface
+huggingface_hub>=0.20.0
+-e .
